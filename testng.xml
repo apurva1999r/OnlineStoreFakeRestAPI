@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Suite" thread-count="2" parallel="tests">
+
+<listeners>
+	<listener class-name="utils.ExtentReporter"></listener>
+</listeners>
+
+<test name="Product Tests">
+    <classes>
+      <class name="testCases.ProductDataDrivenTest"/>
+      <class name="testCases.ProductTest"/>
+    </classes>
+ </test> <!-- Test -->
+  
+  
+<test name="Users Tests">
+    <classes>
+      <class name="testCases.UserTest"/>
+    </classes>
+ </test> <!-- Test -->
+ 
+ <test name="Cart Tests">
+    <classes>
+      <class name="testCases.CartTest"/>
+    </classes>
+ </test> <!-- Test -->
+ 
+ <test name="Auth Tests">
+    <classes>
+      <class name="testCases.LoginTest"/>
+    </classes>
+ </test> <!-- Test -->
+ 
+  <test name="Schema Tests">
+    <classes>
+      <class name="testCases.SchemaTest"/>
+    </classes>
+ </test> <!-- Test -->
+ 
+</suite> <!-- Suite -->

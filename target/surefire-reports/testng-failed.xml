@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [API Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="utils.ExtentReporter"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="Users Tests(failed)" verbose="0">
+    <classes>
+      <class name="testCases.UserTest">
+        <methods>
+          <include name="testGetUsersWithLimit"/>
+          <include name="testGetAllUsers"/>
+          <include name="setup"/>
+          <include name="testGetUsersById"/>
+          <include name="testDeletUser"/>
+          <include name="testUpdateUser"/>
+          <include name="testGetUsersSortAsc"/>
+          <include name="testGetUsersSortDesc"/>
+          <include name="testCreateNewUser"/>
+        </methods>
+      </class> <!-- testCases.UserTest -->
+    </classes>
+  </test> <!-- Users Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Product Tests(failed)" verbose="0">
+    <classes>
+      <class name="testCases.ProductDataDrivenTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testAddNewProduct" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- testCases.ProductDataDrivenTest -->
+      <class name="testCases.ProductTest">
+        <methods>
+          <include name="testGetAllCategory"/>
+          <include name="setup"/>
+          <include name="testGetAllProducts"/>
+          <include name="testGetLimitedProducts"/>
+          <include name="testGetSortedProductsDesc"/>
+          <include name="testGetProductsByID"/>
+          <include name="testDeleteProduct"/>
+          <include name="testUpdateProduct"/>
+          <include name="testGetProductByCategory"/>
+          <include name="testAddNewProduct"/>
+          <include name="testGetSortedProductsAsc"/>
+        </methods>
+      </class> <!-- testCases.ProductTest -->
+    </classes>
+  </test> <!-- Product Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Auth Tests(failed)" verbose="0">
+    <classes>
+      <class name="testCases.LoginTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testInavalidUserLogin"/>
+          <include name="testValidUserLogin"/>
+        </methods>
+      </class> <!-- testCases.LoginTest -->
+    </classes>
+  </test> <!-- Auth Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Schema Tests(failed)" verbose="0">
+    <classes>
+      <class name="testCases.SchemaTest">
+        <methods>
+          <include name="testProductSchema"/>
+          <include name="setup"/>
+          <include name="testUsersSchema"/>
+          <include name="testCartSchema"/>
+        </methods>
+      </class> <!-- testCases.SchemaTest -->
+    </classes>
+  </test> <!-- Schema Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Cart Tests(failed)" verbose="0">
+    <classes>
+      <class name="testCases.CartTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testUpdateCart"/>
+          <include name="testDeleteCart"/>
+          <include name="testGetCartByLimit"/>
+          <include name="testCreateCart"/>
+          <include name="testGetCartSortDesc"/>
+          <include name="testGetUserCart"/>
+          <include name="testGetCartSortAsc"/>
+          <include name="testGetAllCarts"/>
+        </methods>
+      </class> <!-- testCases.CartTest -->
+    </classes>
+  </test> <!-- Cart Tests(failed) -->
+</suite> <!-- Failed suite [API Suite] -->
